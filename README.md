@@ -46,6 +46,7 @@ WHERE
 ORDER BY salary_year_avg DESC
 LIMIT 10;
 ```
+<img width="984" height="784" alt="image" src="https://github.com/user-attachments/assets/2461e77e-57c6-4cef-92c8-cce61063464c" />
 
 - **Remote Availability:** Highly-compensated remote data analyst roles are still available as of Q4 2023, even after a global return-to-office mandate many companies are implementing following the COVID-19 pandemic.
 - **Wide Salary Range:** The top 3 roles by compensation are titled "Data Analyst", "Director of Analytics", and "Associate Director - Data Insights". The posted salaries of these roles, respectively, are $650,000, $336,500, and $255,829 - an incredibly wide range with Mantys (the company tied to the Data Analyst posting) paying ~93% more for an entry-to-mid-level position over a senior management role with Meta (the company tied to the Director of Analytics role).
@@ -81,6 +82,7 @@ INNER JOIN skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
 ORDER BY
     salary_year_avg DESC;
 ```
+<img width="984" height="784" alt="image" src="https://github.com/user-attachments/assets/cfc3eca7-1a6a-4286-b20b-55ff2b10ff74" />
 
 The results presented the following:
 - **Recurring Competencies:** Every one of the highest paying jobs listed SQL with 90% listing both SQL and Python as the most commonly-included skill(s).
