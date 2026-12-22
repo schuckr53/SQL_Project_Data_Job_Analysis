@@ -129,6 +129,7 @@ ORDER BY
     avg_salary DESC
 LIMIT 25;
 ```
+<img width="1384" height="784" alt="image" src="https://github.com/user-attachments/assets/4195cdc2-1fbf-4575-9685-bd70864b9f4e" />
 
 The results presented the following:
 - **Unique Knowledge:** While there were some recognizable skills I had found in my earlier queries, top-paying skills appear to be those that are sub-specialties of larger SaaS entities. Specifically, the skills I had become more familiar with as a result of Luke's SQL course or related content were rare in comparison to more novel tools under machine learning and online repository software.
