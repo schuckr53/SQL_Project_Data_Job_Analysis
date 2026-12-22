@@ -105,6 +105,7 @@ ORDER BY
     demand_count DESC
 LIMIT 5;
 ```
+<img width="979" height="584" alt="image" src="https://github.com/user-attachments/assets/39940ef0-a072-41d4-b78d-d5ce5cd2aee7" />
 
 The results presented the following:
 - **Large Margin of Demand:** SQL returned with a count of 7,291 job postings specifically listing the skill as a desired competency - a ~58% increase from the 2nd-highest ranked skill in demand, Microsoft Excel, at 4,611 posting mentions.
