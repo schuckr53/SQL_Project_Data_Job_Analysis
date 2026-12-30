@@ -22,6 +22,8 @@ I learned how to use the following tools to query this data, as part of the cour
 - **Visual Studio Code**: the workplace for writing my SQL queries and troubleshooting errors in order to gleam the right data for answering my target questions.
 - **Git & GitHub**: background tools that allowed for sharing my work and analysis, providing the ability for further collaboration with friends and the "data nerd" community at large.
 
+I revisited this project to add another layer to my analysis: including visualizations using Python (Pandas, Matplotlib, and Seaborn libraries) that build off of the SQL query results. I was also curious about how AI could help me answer technical questions in real-time, so I disclose that I utilized a web-based Claude agent to review errors and confirm the integration of my systems (VS Code, PostgreSQL, Git) to continue my analysis.
+
 # The Analysis
 Each stage of the project is intended to produce a query in which higher degrees of information can be gleamed from job market for "Data Analyst" roles. The goals are as follows:
 
